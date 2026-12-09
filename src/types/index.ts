@@ -6,4 +6,5 @@ export interface MemberInfo {
   name?: string
   role?: string
   bio?: string
+  avatar?: string | null
 }

@@ -12,62 +12,66 @@ import type { Project, TeamMember, TutorialStep, MemberInfo } from '../types'
 const memberinfo: MemberInfo[] = [
   {
     class: '電機四',
-    name: '余O昇',
+    name: '余光昇',
     role: '上台報告、測試與反饋',
-    bio: ''
+    bio: '',
+    avatar: import.meta.env.BASE_URL + 'images/member-1.jpg'
   },
   {
     class: '護理三',
-    name: '邱O璇',
+    name: '邱鈺璇',
     role: '協助長者健康需求評估、參與輔具設計發想',
-    bio: ''
+    bio: '',
+    avatar: import.meta.env.BASE_URL + 'images/member-2.jpg'
   },
   {
     class: '資工一',
-    name: '楊O翔',
+    name: '楊喻翔',
     role: '機動組員',
-    bio: ''
+    bio: '',
+    avatar: import.meta.env.BASE_URL + 'images/member-3.jpg'
   },
   {
     class: '資工一',
-    name: '陳O光',
+    name: '陳怡光',
     role: '機動組員',
-    bio: ''
+    bio: '',
+    avatar: import.meta.env.BASE_URL + 'images/member-4.jpg'
   },
   {
     class: '資工一',
-    name: '林O丞',
+    name: '林奕丞',
     role: '網頁設計、應用程式設計',
-    bio: ''
+    bio: '',
+    avatar: import.meta.env.BASE_URL + 'images/member-5.jpg'
   },
   {
     class: '資工一',
-    name: '沈O宇',
+    name: '沈少宇',
     role: ' 參與討論、想法提供、技術支援',
-    bio: ''
+    bio: '',
+    avatar: null
   }
 ]
 
 export const project: Project = {
-  version: '0.10.0',
+  version: '0.16.0',
   name: 'Notehub 樂齡日記', platform: 'Android App', repository: 'https://github.com/idealproduct/NoteHub', webRepository: 'https://github.com/idealproduct/NoteHubWeb',
   screenshot: import.meta.env.BASE_URL + 'images/app-phase2.png',
   screenshotCaption: '官方 Phase 2 驗證截圖，非目前操作介面',
   tags: ['Android', 'Kotlin', 'Jetpack Compose', 'Material 3', 'Room', 'DataStore', 'CameraX', 'ExifInterface', 'AlarmManager', 'WorkManager', 'Google Calendar API'],
 }
-// 填入已確認的指導教授姓名。
 // export const course = { advisor: '黃玉苹教授 趙于翔教授' }
 export const contact = { email: 's111314108@student.nqu.edu.tw' }
 // 僅加入已取得本人同意且確認的成員資料；avatar 可使用 import.meta.env.BASE_URL + 'images/檔名'。
 export const team: TeamMember[] = Array.from({ length: 6 }, (_, index) => ({
   id: `member-${index + 1}`,
-  // name: `成員 ${String(index + 1).padStart(2, '0')}・姓名待補`,
-  // name: `${memberinfo[index].class}    ${memberinfo[index].name}`,
   name: `${memberinfo[index].name}`,
   // role: '團隊職責待補',
   role: `${memberinfo[index].role ? memberinfo[index].role : '團隊職責待補'}`,
   // bio: '個人簡介待補，確認後將在這裡介紹這位夥伴。',
-  bio: `${memberinfo[index].bio ? memberinfo[index].bio : ''}`
+  bio: `${memberinfo[index].bio ? memberinfo[index].bio : ''}`,
+  avatar: `${memberinfo[index].avatar ? memberinfo[index].avatar : ''}`
 }))
 export const navigation = [{ id: 'home', label: '首頁' }, { id: 'about', label: '關於我們' }, { id: 'features', label: '專案特色' }, { id: 'works', label: '作品介紹' }, { id: 'tutorial', label: '使用教學' }, { id: 'contact', label: '聯絡我們' }]
 export const features = [
