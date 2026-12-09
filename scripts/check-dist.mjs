@@ -9,6 +9,7 @@ const allowed = [
   /^CNAME$/,
   /^\.nojekyll$/,
   /^images\/app-phase2\.png$/,
+  /^images\/member-[1-5]\.jpg$/,
   /^assets\/[\w-]+\.(?:js|css)$/,
 ]
 const credentialPatterns = [

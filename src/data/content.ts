@@ -14,42 +14,42 @@ const memberinfo: MemberInfo[] = [
     class: '電機四',
     name: '余光昇',
     role: '上台報告、測試與反饋',
-    bio: '',
+    bio: null,
     avatar: import.meta.env.BASE_URL + 'images/member-1.jpg'
   },
   {
     class: '護理三',
     name: '邱鈺璇',
     role: '協助長者健康需求評估、參與輔具設計發想',
-    bio: '',
+    bio: null,
     avatar: import.meta.env.BASE_URL + 'images/member-2.jpg'
   },
   {
     class: '資工一',
     name: '楊喻翔',
     role: '機動組員',
-    bio: '',
+    bio: null,
     avatar: import.meta.env.BASE_URL + 'images/member-3.jpg'
   },
   {
     class: '資工一',
     name: '陳怡光',
     role: '機動組員',
-    bio: '',
+    bio: null,
     avatar: import.meta.env.BASE_URL + 'images/member-4.jpg'
   },
   {
     class: '資工一',
     name: '林奕丞',
     role: '網頁設計、應用程式設計',
-    bio: '',
+    bio: null,
     avatar: import.meta.env.BASE_URL + 'images/member-5.jpg'
   },
   {
     class: '資工一',
     name: '沈少宇',
     role: ' 參與討論、想法提供、技術支援',
-    bio: '',
+    bio: null,
     avatar: null
   }
 ]
